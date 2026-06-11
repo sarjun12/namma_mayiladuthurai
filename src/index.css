@@ -1,0 +1,115 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom font utilities */
+.font-tamil {
+  font-family: 'Noto Sans Tamil', sans-serif;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base body — sand cream background, dark gray text */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f4e3;
+  color: #374151;
+}
+
+/* Scrollbar styling — delta green */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #d1fae5;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #40916c;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2d6a4f;
+}
+
+/* Custom layer utilities */
+@layer components {
+  /* Hero: forest green → leaf green gradient */
+  .page-hero {
+    @apply relative overflow-hidden text-white py-20 px-4 text-center;
+    background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 50%, #40916c 100%);
+  }
+
+  .page-hero-title {
+    @apply text-4xl md:text-5xl font-bold mb-4 drop-shadow-lg;
+  }
+
+  .page-hero-sub {
+    @apply text-lg md:text-xl max-w-2xl mx-auto;
+    color: #d1fae5;
+  }
+
+  /* Cards: rice white bg, left border accent in leafGreen */
+  .card-base {
+    @apply rounded-2xl shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 overflow-hidden border-l-4;
+    background-color: #fefdf8;
+    border-left-color: #40916c;
+  }
+
+  /* Section titles: earth brown with left border in leafGreen */
+  .section-title {
+    @apply text-3xl md:text-4xl font-bold mb-2 pl-3 border-l-4;
+    color: #7c5c3a;
+    border-left-color: #40916c;
+  }
+
+  .section-sub {
+    @apply text-gray-500 mb-10 text-base;
+  }
+
+  /* Buttons */
+  .btn-primary {
+    @apply text-white font-semibold px-6 py-3 rounded-full transition-all duration-200 hover:scale-105 shadow-md;
+    background-color: #40916c;
+  }
+
+  .btn-primary:hover {
+    background-color: #1b4332;
+  }
+
+  .btn-secondary {
+    @apply font-semibold px-6 py-3 rounded-full transition-all duration-200 hover:scale-105 shadow-md border;
+    background-color: #fefdf8;
+    color: #2d6a4f;
+    border-color: #40916c;
+  }
+
+  .btn-secondary:hover {
+    background-color: #d1fae5;
+  }
+
+  /* Filter buttons */
+  .filter-btn {
+    @apply px-4 py-2 rounded-full font-medium text-sm transition-all duration-200;
+  }
+
+  .filter-btn-active {
+    @apply text-white shadow-md;
+    background-color: #40916c;
+  }
+
+  .filter-btn-inactive {
+    @apply bg-white;
+    border: 1px solid #40916c;
+    color: #40916c;
+  }
+
+  .filter-btn-inactive:hover {
+    background-color: #d1fae5;
+  }
+}

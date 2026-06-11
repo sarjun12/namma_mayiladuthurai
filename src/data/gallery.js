@@ -1,0 +1,88 @@
+export const galleryItems = [
+  {
+    id: 1,
+    emoji: '🛕',
+    caption: 'Mayuranathaswamy Temple Gopuram',
+    category: 'Temples',
+    gradient: 'from-orange-400 to-red-600',
+  },
+  {
+    id: 2,
+    emoji: '🌅',
+    caption: 'Cauvery River at Dawn',
+    category: 'Nature',
+    gradient: 'from-blue-400 to-cyan-300',
+  },
+  {
+    id: 3,
+    emoji: '🎊',
+    caption: 'Pongal Celebration in a Village',
+    category: 'Festivals',
+    gradient: 'from-yellow-400 to-orange-500',
+  },
+  {
+    id: 4,
+    emoji: '🐟',
+    caption: 'Fresh Catch at Poompuhar Beach',
+    category: 'People',
+    gradient: 'from-teal-400 to-blue-500',
+  },
+  {
+    id: 5,
+    emoji: '🏛️',
+    caption: 'Thirukadaiyur Temple Corridor',
+    category: 'Temples',
+    gradient: 'from-amber-500 to-yellow-600',
+  },
+  {
+    id: 6,
+    emoji: '🌾',
+    caption: 'Paddy Fields of the Delta',
+    category: 'Nature',
+    gradient: 'from-green-400 to-emerald-600',
+  },
+  {
+    id: 7,
+    emoji: '🎨',
+    caption: 'Kolam Art at Village Doorstep',
+    category: 'People',
+    gradient: 'from-pink-400 to-rose-500',
+  },
+  {
+    id: 8,
+    emoji: '🎺',
+    caption: 'Sikkal Temple Festival Crowd',
+    category: 'Festivals',
+    gradient: 'from-purple-500 to-indigo-600',
+  },
+  {
+    id: 9,
+    emoji: '⛵',
+    caption: 'Fishermen Setting Out at Sunrise',
+    category: 'People',
+    gradient: 'from-sky-400 to-blue-600',
+  },
+  {
+    id: 10,
+    emoji: '🏰',
+    caption: 'Tranquebar Fort by the Sea',
+    category: 'Nature',
+    gradient: 'from-slate-400 to-gray-600',
+  },
+  {
+    id: 11,
+    emoji: '🍛',
+    caption: 'Street Food — Kari Dosai Stall',
+    category: 'Food',
+    gradient: 'from-yellow-500 to-amber-600',
+  },
+  {
+    id: 12,
+    emoji: '🐂',
+    caption: 'Bullock Cart Race at Village Fair',
+    category: 'Festivals',
+    gradient: 'from-red-400 to-orange-500',
+  },
+]
+
+export const galleryCategories = ['All', 'Temples', 'Nature', 'Festivals', 'People', 'Food']
